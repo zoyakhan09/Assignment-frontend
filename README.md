@@ -1,70 +1,44 @@
-# Getting Started with Create React App
+▶️ npm start
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Starts the application in development mode.
 
-## Available Scripts
+The app will open automatically at
+http://localhost:3000
 
-In the project directory, you can run:
+Any changes you make to the code will reload the page
 
-### `npm start`
+Linting or runtime errors will appear in the browser console
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+🧪 npm test
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Runs the test environment in watch mode.
 
-### `npm test`
+Tests will automatically re-run when files change
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Useful for continuous testing during development
 
-### `npm run build`
+More details can be found in the official React testing documentation
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+🏗️ npm run build
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Creates an optimized production build.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Outputs the final files into the build/ directory
 
-### `npm run eject`
+Code is minified and optimized for performance
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Filenames include hashes for better caching
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The app is ready for deployment after this step
+⚠️ npm run eject
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+This command exposes all configuration files.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Once executed, this action cannot be reversed
 
-## Learn More
+Webpack, Babel, ESLint, and other configs are copied into your project
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Gives full control over build and tooling setup
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Recommended only if advanced customization is required
 
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
